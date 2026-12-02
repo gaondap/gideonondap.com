@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CV — Gideon Ondap</title>
+  <script>
+    try { if (localStorage.getItem("theme") !== "light") document.documentElement.classList.add("dark"); }
+    catch (e) { document.documentElement.classList.add("dark"); }
+  </script>
+  <link rel="stylesheet" href="../assets/pdfview.css" />
+</head>
+<body>
+  <!-- Desktop: the browser's built-in multi-page PDF viewer. -->
+  <iframe class="pdfframe" src="CV.pdf?v=2026_12" title="CV"></iframe>
+
+  <!-- Phones/tablets only render page 1 of an iframed PDF, so pdfview.css
+       swaps the iframe for this hand-off card that opens the PDF directly. -->
+  <main class="handoff">
+    <p class="backlink"><a href="../">&larr; Gideon Ondap</a></p>
+    <h1>CV</h1>
+    <p class="meta">Curriculum vitae · PDF</p>
+    <p class="btnrow"><a class="btn" href="CV.pdf?v=2026_12">Open PDF</a></p>
+    <p class="tip">Opens in your browser&rsquo;s PDF viewer, which scrolls through every page.</p>
+  </main>
+</body>
+</html>
