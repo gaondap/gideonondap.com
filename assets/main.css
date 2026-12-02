@@ -123,3 +123,7 @@ footer a{ color:var(--muted); }
 .session ul.plain{ margin-top:.4rem; }
 .session ul.plain .kind{ color:var(--muted); }
 .page .note{ margin-top:1.6rem; color:var(--muted); font-size:.95rem; }
+
+details.course .body h3{ font-size:1rem; font-weight:600; color:var(--ink); margin:.5rem 0 .2rem; }
+details.course .body ul{ margin:0 0 .4rem; padding-left:1.2rem; }
+details.course .body .term{ color:var(--faint); }
